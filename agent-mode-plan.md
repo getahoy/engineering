@@ -157,6 +157,9 @@ Rules:
   ("Opening Render", "Clicking ahoy-web", "Waiting for your OK to restart"), with a Stop
   button.
 - Risky steps and questions use the existing sheets (confirm, choice, hold to answer).
+- Point before a risky click: while the phone asks to confirm, the Mac highlights the exact
+  button it will press, using the existing overlay, so the person sees what will happen.
+  (Clicky shows a pointer in the same way.)
 - The final reply says what was done, or what it tried and where it stopped.
 
 ## Where it runs
